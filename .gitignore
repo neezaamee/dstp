@@ -1,0 +1,40 @@
+# Environment, secrets & certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Uploaded student & user media
+/StudentImages/
+
+# Database backups & large data dumps (schema/migrations in /db/ remain tracked)
+/db-backup-files/
+/db/dstp.sql
+/ds_ctpfsd_merged_*.sql
+last_backup.txt
+
+# Logs, archives, temp files & Windows shortcuts
+error_log
+**/error_log
+*.log
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.bak
+*.tmp
+*.lnk
+/_archive/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
